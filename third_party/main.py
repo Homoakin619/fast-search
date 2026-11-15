@@ -8,6 +8,8 @@ from fastapi import FastAPI
 from pydantic import BaseModel
 import json
 
+import utils.transport
+import utils.session
 app = FastAPI()
 
 class Query(BaseModel):
